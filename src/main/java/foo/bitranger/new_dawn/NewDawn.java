@@ -1,5 +1,6 @@
 package foo.bitranger.new_dawn;
 
+import foo.bitranger.new_dawn.items.ModItems;
 import net.fabricmc.api.ModInitializer;
 
 import org.slf4j.Logger;
@@ -20,5 +21,6 @@ public class NewDawn implements ModInitializer {
 		// Proceed with mild caution.
 
 		LOGGER.info("Hello Fabric world!");
+        ModItems.registerModItems();
 	}
 }
